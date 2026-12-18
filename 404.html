@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>This site has moved</title>
+<p>NASA-IMPACT is now team-odsi. This page has moved to
+   <a id="l" href="https://team-odsi.github.io/">team-odsi.github.io</a>.</p>
+<script>
+  var u = "https://team-odsi.github.io" + location.pathname + location.search + location.hash;
+  document.getElementById("l").href = u;
+  document.getElementById("l").textContent = u;
+  location.replace(u);
+</script>
